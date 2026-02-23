@@ -1,15 +1,4 @@
-<h1 align="center">Abhishek Kapoor</h1>
-<h3 align="center">Data Scientist</h3>
-
-<p align="center">
-  Turning data into intelligence. Turning models into systems.
-</p>
-
----
-
-## About Me
-
-Hi, I'm Abhishek Kapoor — a Data Scientist.
+Hi, I'm Abhishek Kapoor, a Data Scientist from India.
 
 I work at the intersection of data, machine learning, and intelligent systems. With 3+ years of hands-on experience, I’ve moved beyond theory and into building real-world, production-ready solutions through internships and advanced projects.
 
@@ -22,12 +11,3 @@ I believe in evidence over intuition, experiments over assumptions, and data ove
 > **Data speaks louder than assumptions.**
 
 ---
-
-## Technical Focus
-
-- Machine Learning & Deep Learning
-- Large Language Models & AI Agents
-- Data Analytics & Feature Engineering
-- End-to-End ML Pipelines
-- Model Deployment & Optimization
-- MLOps & Production Systems
