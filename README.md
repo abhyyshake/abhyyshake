@@ -1,4 +1,10 @@
-Hi, I'm Abhishek Kapoor, a Data Scientist from India.
+<h1 align="center">Abhishek Kapoor</h1>
+<h3 align="center">Data Scientist</h3>
+
+---
+## About Me
+
+Hi, I'm Abhishek Kapoor — a Data Scientist.
 
 I work at the intersection of data, machine learning, and intelligent systems. With 3+ years of hands-on experience, I’ve moved beyond theory and into building real-world, production-ready solutions through internships and advanced projects.
 
@@ -9,5 +15,3 @@ I specialize in transforming raw, unstructured data into meaningful insights, sc
 I believe in evidence over intuition, experiments over assumptions, and data over opinions.
 
 > **Data speaks louder than assumptions.**
-
----
