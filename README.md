@@ -1,7 +1,4 @@
-<h1 align="center">Abhishek Kapoor</h1>
-<h3 align="center">Data Scientist</h3>
 
----
 ## About Me
 
 Hi, I'm Abhishek Kapoor — a Data Scientist.
