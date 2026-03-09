@@ -1,7 +1,5 @@
 
-## About Me
-
-Hi, I'm Abhishek Kapoor — a Data Scientist from India
+## Hi, I'm Abhishek Kapoor — a Data Scientist from India
 
 I work at the intersection of data, machine learning, and intelligent systems. With 3+ years of hands-on experience, I’ve moved beyond theory and into building real-world, production-ready solutions through internships and advanced projects.
 
