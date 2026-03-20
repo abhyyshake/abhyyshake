@@ -1,12 +1,13 @@
 
-## Hi, I'm Abhishek Kapoor — a Data Scientist from India
 
-I work at the intersection of data, machine learning, and intelligent systems. With 3+ years of hands-on experience, I’ve moved beyond theory and into building real-world, production-ready solutions through internships and advanced projects.
+## Hello, I’m Abhishek Kapoor, a data scientist based in India.
 
-From statistical models to deep learning architectures and large language models (next-token predictors), I enjoy understanding systems from first principles and engineering them for reliability and impact.
+I’ve spent the past few years working through machine learning and AI from both sides theory and practice with a strong inclination toward first principles. I like understanding what’s happening underneath the abstractions, not just using them.
 
-I specialize in transforming raw, unstructured data into meaningful insights, scalable pipelines, and AI-driven applications that support real business decisions.
+My work has gradually moved from learning concepts to building systems taking ideas from papers and intuition, and turning them into models and pipelines that behave as expected.
 
-I believe in evidence over intuition, experiments over assumptions, and data over opinions.
+I’m particularly interested in how models learn, how they generalize, and where they begin to break. I tend to look closely at assumptions, edge cases, and the gap between clean theory and real data.
 
-> **Data speaks louder than assumptions.**
+A lot of what I do involves experimentation trying things, measuring them, refining them, and staying close to the evidence.
+
+I care about clarity of thought, depth of understanding, and keeping things simple where possible.
