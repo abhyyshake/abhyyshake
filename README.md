@@ -1,5 +1,3 @@
-
-
 ## Hello, I’m Abhishek Kapoor, a data scientist based in India.
 
 I’ve spent the past few years working through machine learning and AI from both sides theory and practice with a strong inclination toward first principles. I like understanding what’s happening underneath the abstractions, not just using them.
