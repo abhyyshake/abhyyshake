@@ -1,11 +1,7 @@
-## Hello, I’m Abhishek Kapoor, a data scientist based in India.
+## Hi, I'm Abhishek Kapoor.
 
-I’ve spent the past few years working through machine learning and AI from both sides theory and practice with a strong inclination toward first principles. I like understanding what’s happening underneath the abstractions, not just using them.
+I'm a machine learning engineer based in India. I'm drawn to probability, statistics, and how pure mathematics learns parameters from raw data to capture complex patterns.
 
-My work has gradually moved from learning concepts to building systems taking ideas from papers and intuition, and turning them into models and pipelines that behave as expected.
+Because I don't like treating models as black boxes, I spend a lot of time building things from scratch to see what actually happens underneath the abstractions. At the same time, I care about making machine learning work for real business requirements: questioning assumptions, handling messy edge cases, and keeping the prediction layer separate from the business logic layer so systems stay clean and reliable in production.
 
-I’m particularly interested in how models learn, how they generalize, and where they begin to break. I tend to look closely at assumptions, edge cases, and the gap between clean theory and real data.
-
-A lot of what I do involves experimentation trying things, measuring them, refining them, and staying close to the evidence.
-
-I care about clarity of thought, depth of understanding, and keeping things simple where possible.
+Outside of code, I enjoy reading about physics, especially quantum mechanics and how uncertainty sits at the foundation of how nature behaves.
