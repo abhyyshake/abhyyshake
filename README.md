@@ -1,7 +1,9 @@
 ## Hi, I'm Abhishek Kapoor.
 
-I'm a machine learning engineer based in India. I'm drawn to probability, statistics, and how pure mathematics learns parameters from raw data to capture complex patterns.
+I'm a machine learning engineer based in India, mostly driven by curiosity about what is happening in ML research and how intelligence actually emerges.
 
-Because I don't like treating models as black boxes, I spend a lot of time building things from scratch to see what actually happens underneath the abstractions. At the same time, I care about making machine learning work for real business requirements: questioning assumptions, handling messy edge cases, and keeping the prediction layer separate from the business logic layer so systems stay clean and reliable in production.
+What pulls me in most is the question of how we can make AI genuinely intelligent, and how that connects to human consciousness. I learn best by building things from scratch, breaking them, and watching how they behave up close.
 
-Outside of code, I enjoy reading about physics, especially quantum mechanics and how uncertainty sits at the foundation of how nature behaves.
+Lately, I have also started learning about quantum computing and quantum machine learning, trying to understand how quantum systems compute and where they can actually be useful.
+
+More about my work and writing at [abhyyshake.github.io](https://abhyyshake.github.io/) · [LinkedIn](https://www.linkedin.com/in/abhyyshake/) · [Email](mailto:909abhishekkapoor@gmail.com)
